@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #253238;
+  --color-muted: #63747b;
+  --color-paper: #fffdf8;
+  --color-soft: #f4fbf8;
+  --color-mint: #88d8c0;
+  --color-mint-dark: #1c8f7a;
+  --color-coral: #ff7b72;
+  --color-coral-dark: #d94f49;
+  --color-sun: #ffc857;
+  --color-sky: #a9d8ff;
+  --shadow-soft: 0 18px 44px rgba(34, 54, 61, 0.13);
+  --shadow-button: 0 12px 26px rgba(255, 123, 114, 0.26);
+}
+
+:root {
+  --line: rgba(37, 50, 56, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: #253238;
+  background: #fffdf8;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.hero-bg {
+  background-image:
+    linear-gradient(90deg, rgba(255, 253, 248, 0.96) 0%, rgba(255, 253, 248, 0.86) 38%, rgba(255, 253, 248, 0.36) 70%, rgba(255, 253, 248, 0.08) 100%),
+    linear-gradient(180deg, rgba(255, 253, 248, 0) 64%, #fffdf8 100%),
+    url("https://images.unsplash.com/photo-1528846104175-4fd300ee59da?auto=format&fit=crop&w=2200&q=88");
+  background-position: center;
+  background-size: cover;
+}
+
+.control {
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.88);
+  padding: 10px 12px;
+  color: #253238;
+  outline: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.control:focus {
+  border-color: #1c8f7a;
+  box-shadow: 0 0 0 4px rgba(136, 216, 192, 0.24);
+}
+
+.toast-enter {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  pointer-events: auto;
+}
+
+.pet-map {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+}
+
+.map-land {
+  fill: #f9efe6;
+  stroke: rgba(37, 50, 56, 0.12);
+  stroke-width: 2;
+}
+
+.map-hospital {
+  fill: #e9f7ff;
+  stroke: rgba(37, 50, 56, 0.12);
+  stroke-width: 2;
+}
+
+.map-park {
+  fill: #d9f4e9;
+  stroke: rgba(28, 143, 122, 0.22);
+  stroke-width: 2;
+}
+
+.map-road-base {
+  fill: none;
+  stroke: rgba(37, 50, 56, 0.18);
+  stroke-linecap: round;
+  stroke-width: 34;
+}
+
+.map-road {
+  fill: none;
+  stroke: #ffffff;
+  stroke-linecap: round;
+  stroke-width: 26;
+}
+
+.map-road-main {
+  stroke: #fff7dc;
+}
+
+.map-road-line {
+  fill: none;
+  stroke: rgba(37, 50, 56, 0.22);
+  stroke-dasharray: 11 16;
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.map-small-road {
+  fill: none;
+  stroke: rgba(37, 50, 56, 0.18);
+  stroke-linecap: round;
+  stroke-width: 9;
+}
+
+.map-path {
+  fill: none;
+  stroke: #ff7b72;
+  stroke-dasharray: 8 10;
+  stroke-linecap: round;
+  stroke-width: 5;
+}
+
+.map-text,
+.map-text-small {
+  fill: rgba(37, 50, 56, 0.72);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-weight: 800;
+}
+
+.map-text {
+  font-size: 18px;
+}
+
+.map-text-small {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.map-pin-shadow {
+  fill: rgba(37, 50, 56, 0.18);
+}
+
+.map-pin {
+  fill: #ff7b72;
+  stroke: #253238;
+  stroke-width: 4;
+}
+
+.map-pin-core {
+  fill: #fffdf8;
+}
+
+.map-paw {
+  fill: #253238;
+}
+
+.map-shop-tag {
+  fill: #ffffff;
+  stroke: rgba(37, 50, 56, 0.18);
+  stroke-width: 2;
+}
+
+@media (max-width: 767px) {
+  .hero-bg {
+    background-image:
+      linear-gradient(180deg, rgba(255, 253, 248, 0.96) 0%, rgba(255, 253, 248, 0.88) 58%, rgba(255, 253, 248, 0.72) 100%),
+      url("https://images.unsplash.com/photo-1528846104175-4fd300ee59da?auto=format&fit=crop&w=1400&q=86");
+    background-position: center top;
+  }
+}
